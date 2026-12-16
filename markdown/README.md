@@ -19,17 +19,16 @@ Sit perspiciatis non omnis voluptas.*
 
 ## Title 2
 
-*Eum distinctio aut placeat impedit ut assumenda sed temporibus. In voluptate veniam nesciunt facere assumenda qui ut aliquid. Aperiam laudantium repudiandae quasi porro in odit aperiam dolorum. Delectus voluptatum sit maiores tempore quod totam.
+*Eum distinctio aut placeat impedit ut assumenda sed temporibus. In voluptate veniam nesciunt facere assumenda qui ut aliquid. Aperiam laudantium repudiandae quasi porro in odit aperiam dolorum. Delectus voluptatum sit maiores tempore quod totam.*
 
 ### Title 3
 
-*Neque ratione neque dignissimos dolores. Voluptatem quia aut voluptatum illo. Reprehenderit explicabo animi quisquam voluptatem ullam aut. Iste placeat enim laborum aut. Atque deserunt quia officia voluptas dolor doloribus fugiat.
+*Neque ratione neque dignissimos dolores. Voluptatem quia aut voluptatum illo. Reprehenderit explicabo animi quisquam voluptatem ullam aut. Iste placeat enim laborum aut. Atque deserunt quia officia voluptas dolor doloribus fugiat.*
 
 **fugiatetr**  • **epellendusmaxim**  • **eutvoluptati**  • **busquisdolorquod**
 
 </div>
 
-**fugiatetr**  • **epellendusmaxim**  • **eutvoluptati**  • **busquisdolorquod**
 
 
 
