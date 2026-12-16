@@ -29,7 +29,7 @@ Sit perspiciatis non omnis voluptas.*
 
 <h3 align="center">H3 Title  | H3 Title | H3 Title</h3>
 
-<div aligh="center">
+<div align="center">
 **fugiatetr**  • **epellendusmaxim**  • **eutvoluptati**  • **busquisdolorquod**
 </div>
 
